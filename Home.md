@@ -1,6 +1,13 @@
 ## zsh
 
-http://uchuzsh.connpass.com/event/13809/presentation/
+- http://zsh.sourceforge.net/Doc/Release/index.html
+- http://uchuzsh.connpass.com/event/13809/presentation/
+
+### 組み込みコマンド
+
+- alias
+- autoload
+- setopt
 
 ### 補完機能
 
