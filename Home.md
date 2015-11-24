@@ -2,6 +2,15 @@
 
 http://uchuzsh.connpass.com/event/13809/presentation/
 
+### 補完機能
+
+補完機能を有効にする。（Ubuntuではデフォルトで有効になってた）
+
+```
+autoload -Uz compinit
+compinit
+```
+
 ### エイリアス
 
 例：
