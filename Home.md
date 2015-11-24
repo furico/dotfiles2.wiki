@@ -1,3 +1,5 @@
+- [zsh](zsh)
+
 ## zsh
 
 - http://zsh.sourceforge.net/Doc/Release/index.html
