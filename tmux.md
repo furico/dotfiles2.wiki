@@ -32,3 +32,10 @@ set-window-option -g mode-keys vi
 ```
 <Prefix>-[
 ```
+
+コピーモード中の操作（キーバインドがvi風の場合）
+
+- コピーモードを抜ける : q
+- 選択開始 : Space
+- 選択部分をコピー : Enter
+- 選択解除 : Escape
