@@ -1,0 +1,34 @@
+## マニュアル
+
+- http://manpages.ubuntu.com/manpages/trusty/en/man1/tmux.1.html
+
+## プレフィックスキーの設定
+
+デフォルト `C-b` を `C-q` に変更。
+
+```
+unbind-key C-b
+set-option -g prefix C-q
+```
+
+## コピーモードのキーバインドの設定
+
+vi風にする。
+
+```
+set-window-option -g mode-keys vi
+```
+
+## コピーモード
+
+コピーモードに入る。
+
+```
+<Prefix>-[
+```
+
+ペーストする。
+
+```
+<Prefix>-[
+```
