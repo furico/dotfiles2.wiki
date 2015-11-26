@@ -4,6 +4,28 @@
 - https://github.com/mollifier/uchuzsh
 - http://uchuzsh.connpass.com/event/13809/presentation/
 
+## コマンドライン履歴の活用
+
+grepで全件から検索
+
+`alias ha='history -n 1 | grep'` に設定した。
+
+```
+ha PATTERN
+```
+
+インクリメンタル検索
+
+```
+^R  PATTERN
+```
+
+今の入力を元に履歴から補完
+
+```
+入力中に ^O（オー）
+```
+
 ### 組み込みコマンド
 
 - alias
