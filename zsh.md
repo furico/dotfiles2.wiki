@@ -1,6 +1,7 @@
 ## 参考
 
 - http://zsh.sourceforge.net/Doc/Release/index.html
+- https://github.com/mollifier/uchuzsh
 - http://uchuzsh.connpass.com/event/13809/presentation/
 
 ### 組み込みコマンド
