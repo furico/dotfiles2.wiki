@@ -1,3 +1,4 @@
 - [vim](vim)
 - [zsh](zsh)
 - [tmux](tmux)
+- [コマンド ラインを使った Dropbox のヘッドレス インストール](https://www.dropbox.com/install?os=lnx)
